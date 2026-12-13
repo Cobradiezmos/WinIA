@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-12T22:57:16.348403+00:00",
+  "started_at": "2026-12-13T22:39:53.274266+00:00",
   "status": "ok",
-  "finished_at": "2026-12-12T23:02:34.168558+00:00",
+  "finished_at": "2026-12-13T22:46:02.330686+00:00",
   "matches": 123993,
   "completed": 123806,
   "upcoming": 187,
-  "value_candidates": 293196
+  "value_candidates": 293247
 }
